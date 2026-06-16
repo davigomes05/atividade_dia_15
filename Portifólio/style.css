@@ -1,0 +1,64 @@
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* Menu lateral */
+#menu{
+    background-color: rgb(170, 116, 116);
+    width: 250px;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+#menu h1{
+    color: rgb(69, 132, 143);
+    text-align: center;
+}
+#menu p{
+    color: rgb(227, 235, 255);
+    text-align: center;
+}
+#menu{
+    color: white;
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #1e293b;
+}
+#menu a:hover{
+    background-color: aqua;
+    color: black;
+}
+
+/* Conteudo */
+#conteudo{
+    margin-left: 310px;
+    padding: 20px;
+}
+
+.secao{
+    background-color: white;
+    border-left: 6px solid aqua;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.secao h2{
+    color: black;
+}
+
+.secao p{
+    color: #475569;
+}
+
+.secao li{
+    color: #475569;
+    margin: 5px;
+}
+
